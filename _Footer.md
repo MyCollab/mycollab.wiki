@@ -1,1 +1,1 @@
-Copyright by [eSoftHead](http://www.esofthead.com) ©MyCollab, LLC. All rights reserved
+Copyright by [© MyCollab LLC](https://www.mycollab.com). All rights reserved
